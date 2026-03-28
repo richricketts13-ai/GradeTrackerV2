@@ -28,4 +28,4 @@ A simple Java console application that allows a user to manage and analyze stude
 - Encapsulation with private variables
 - Working with ArrayLists
 - Writing methods to manage and process data
-- Building a menu-driven console application
+- Building a menu-driven console application# GradeTrackerV2
